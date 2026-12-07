@@ -1,7 +1,5 @@
 extends Node
 
-var shifted := false
-
 func _ready() -> void:
 	$ControlPanel/Cabinet/FuseA.pressed.connect(_on_fuse_a)
 	$ControlPanel/Cabinet/FuseB.pressed.connect(_on_fuse_b)

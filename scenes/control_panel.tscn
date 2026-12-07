@@ -75,8 +75,7 @@ offset_left = 30.0
 offset_top = 260.0
 offset_right = 350.0
 offset_bottom = 390.0
-text = "Watch: voltage
-Status: stable"
+text = "Watch: voltage\nStatus: stable"
 
 [node name="Residents" type="Label" parent="Cabinet"]
 layout_mode = 0

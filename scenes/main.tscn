@@ -14,10 +14,5 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 color = Color(0.035, 0.055, 0.075, 1)
 
-[node name="RoomGlow" type="Polygon2D" parent="."]
-position = Vector2(640, 360)
-color = Color(0.96, 0.64, 0.22, 0.12)
-polygon = PackedVector2Array(-210, -170, 210, -170, 210, 170, -210, 170)
-
 [node name="ControlPanel" parent="." instance=ExtResource("2_panel")]
 position = Vector2(640, 360)
